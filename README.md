@@ -1,7 +1,7 @@
 # Hi, I'm Uma Datta 👋
 
 **Lecturer, Dept. of CSE, Northern University of Business and Technology (NUBT), Khulna, Bangladesh**
-M.Sc. student in CSE, Khulna University · B.Sc. in CSE, Khulna University (2026)
+B.Sc. in CSE, Khulna University (2026)
 
 I work on **remote sensing, computer vision, and spatial data mining**, mostly for coastal Bangladesh: I use satellite imagery and sensor data to track land change, agriculture, and the environment.
 
